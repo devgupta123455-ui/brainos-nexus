@@ -1,0 +1,3 @@
+import {LayoutDashboard,Users,Calendar,Search,Settings,Briefcase,UserRound,ChartNoAxesCombined,Wallet,BookOpen,Mail,FileText,Bell,PanelLeftClose,PanelRightOpen,ChevronDown,Sun,Moon,X,ArrowUpRight} from 'lucide-react';
+export const groups=[['GENERAL',['Command Center',LayoutDashboard]],['TALENT',['Recruitment',Briefcase],['Candidates',Users],['Interviews',Calendar]],['WORKFORCE',['Employees',UserRound],['Performance',ChartNoAxesCombined],['Compensation',Wallet],['Learning & Development',BookOpen]],['OPERATIONS',['Communications',Mail],['Company Policies',FileText],['Analytics',ChartNoAxesCombined]],['SYSTEM',['Settings',Settings],['Ask Nexus Intelligence',PanelRightOpen]]] as const;
+
